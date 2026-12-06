@@ -11,8 +11,16 @@ A Deep Research browser experiment based on [OpenCode](https://github.com/anomal
 
 ## Wiki pages
 - [Architecture](Architecture) — how the embedded browser works (measured from repo)
-- [Standalone Build](Standalone-Build) — what it takes to extract/build as a standalone app
-- [Roadmap](Roadmap) — current status and next steps
+- [Tool Parity Matrix](Tool-Parity-Matrix) — browser tool capabilities to preserve
+- [Source Map](Source-Map) — key source files and responsibilities
+- [Security Model](Security-Model) — trust boundaries and safety rules
+- [SDK Integration](SDK-Integration) — how browser runtime connects to Deep Research SDK
+- [Build and Packaging](Build-and-Packaging) — toolchain/build/release notes
+- [Runtime Choices](Runtime-Choices) — Electron (current) vs alternatives
+- [Known Limits and Risks](Known-Limits-and-Risks) — constraints and risks
+- [Glossary](Glossary) — terms
+- [ADR Index](ADR-Index) — decisions
+- [Roadmap](Roadmap) — status and next steps
 
 ## Status
 - Repo/docs/ADR/changelog/release: set up.
